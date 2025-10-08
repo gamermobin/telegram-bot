@@ -44,7 +44,7 @@ genai.configure(api_key=GEMINI_API_KEY)
 GEMINI_MODEL = "gemini-2.0-flash"
 
 # Flask app to bind a port (for platforms that expect a web service)
-app = Flask(name)
+app = Flask(__name__)
 
 @app.route("/")
 def home():
@@ -310,5 +310,6 @@ def main():
     logging.info("Bot starting...")
     app.run_polling()
 
-if name == "main":
+if __name__ == "__main__":
+
     main()
