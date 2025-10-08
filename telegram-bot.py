@@ -32,7 +32,7 @@ from flask import Flask
 
 logging.basicConfig(level=logging.INFO)
 
-TELEGRAM_TOKEN = os.getenv("8126930463:AAFC_RZZIRrutpqVY_8o9E0qvwaaBC2u-YE")
+TELEGRAM_TOKEN = os.getenv("7865881288:AAEp96RRn2udL0vKDPy80lq4rf3NBYD3Kww")
 GEMINI_API_KEY = os.getenv("AIzaSyBQhSmCbsEhatk0dgyT6Xlkh-cOUxiaESo")
 REPLICATE_TOKEN = os.getenv("r8_aoGOuBcnHyms48vv5Ff6n8EzcesYija3mxnew")
 
@@ -313,3 +313,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
